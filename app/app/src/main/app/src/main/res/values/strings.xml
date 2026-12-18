@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">حبيبتي - اهتمام وتذكير</string>
-    <string name="notif_channel_care">تذكير الاهتمام والخطوبة</string>
-    <string name="notif_channel_love">رسائل الحب الدائمة</string>
-    <string name="notif_channel_events">التذكيرات والمواعيد</string>
-</resources>
